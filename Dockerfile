@@ -1,4 +1,4 @@
-FROM docker:29.10.0
+FROM docker:29.10.1
 
 LABEL maintainer="mail@sobolevn.me"
 LABEL vendor="wemake.services"
